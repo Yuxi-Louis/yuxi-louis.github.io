@@ -1,0 +1,309 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Yuxi Lu is a PhD candidate at the Data Science Institute, University of Technology Sydney, working on multimodal generation, AI4S (remote sensing), and trustworthy AI.">
+  <title>Yuxi Lu · University of Technology Sydney</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="publications.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#about">Skip to content</a>
+  <div class="wrap">
+    <nav class="navigation" aria-label="Page sections">
+      <a href="#about">About</a>
+      <a href="#publications">Publications</a>
+    </nav>
+  </div>
+  <main>
+    <header class="wrap intro" id="about">
+      <div class="profile">
+        <div class="portrait">
+          <img src="assets/yuxi-lu.jpg" width="1920" height="1280" alt="Yuxi Lu">
+        </div>
+        <nav class="contact" aria-label="Contact and profile links">
+          <a id="email-link" href="mailto:yuxi.lu@student.uts.edu.au" aria-label="Email Yuxi Lu" title="yuxi.lu@student.uts.edu.au">
+            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 4.5h18a2 2 0 0 1 2 2v.35l-9.64 7.07a2.3 2.3 0 0 1-2.72 0L1 6.85V6.5a2 2 0 0 1 2-2ZM1 9.02l8.6 6.31a4.06 4.06 0 0 0 4.8 0L23 9.02v8.48a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2Z"/></svg>
+          </a>
+          <a href="https://scholar.google.com/citations?hl=zh-CN&amp;user=ffCzu-YAAAAJ" target="_blank" rel="noopener" aria-label="Google Scholar profile" title="Google Scholar">
+            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 1 0 10.2l4.35 3.36a8.15 8.15 0 0 1 15.3 0L24 10.2Z"/><circle cx="12" cy="16.1" r="6.6"/></svg>
+          </a>
+          <a href="assets/Yuxi_Lu_CV_2026-11-25.pdf" target="_blank" rel="noopener" aria-label="Curriculum vitae (PDF)" title="Curriculum vitae (PDF)"><span aria-hidden="true">CV</span></a>
+          <span class="email-feedback" role="status" aria-live="polite"></span>
+        </nav>
+      </div>
+      <div class="bio">
+        <h1>Yuxi Lu</h1>
+        <p>Hello! I am a PhD candidate at <a href="https://www.uts.edu.au/research/centres/data-science-institute" target="_blank" rel="noopener" title="Data Science Institute">DSI</a> in the <a href="https://www.uts.edu.au/about/faculties/engineering-and-information-technology" target="_blank" rel="noopener">Faculty of Engineering and Information Technology</a>, the <a href="https://www.uts.edu.au/" target="_blank" rel="noopener">University of Technology Sydney</a>, advised by <a class="advisor" href="https://profiles.uts.edu.au/Bin.Liang" target="_blank" rel="noopener">Bin Liang</a> and <a class="advisor" href="https://profiles.uts.edu.au/Zhidong.Li" target="_blank" rel="noopener">Zhidong Li</a>.
+          My research spans multimodal generation, AI4S (remote sensing), and trustworthy AI. I study how LLMs and multimodal generative models can use heterogeneous Earth observation data for cloud removal, hazard forecasting, and disaster response.
+          I’m also interested in LLM alignment, interpretability, and scalable oversight.
+          I was supported by the <a href="https://www.uts.edu.au/for-students/admissions-entry/scholarships/scholarships-search/uts-presidents-scholarship" target="_blank" rel="noopener">UTS President’s Scholarship (UTSP)</a> and work as a research assistant with the <a href="https://www.linkedin.com/company/tdsh/home/" target="_blank" rel="noopener">UNSW–UTS Trustworthy Digital Society Hub</a>.</p>
+      </div>
+    </header>
+
+    <section id="publications" class="wrap papers">
+      <h2>Publications</h2>
+      <div class="filters" role="group" aria-label="Filter publications by research topic" hidden>
+        <button type="button" data-filter="all" aria-pressed="true">All</button>
+        <button type="button" data-filter="remote" aria-pressed="false">Remote sensing</button>
+        <button type="button" data-filter="world" aria-pressed="false">World models</button>
+        <button type="button" data-filter="trust" aria-pressed="false">Trustworthy AI</button>
+      </div>
+      <span id="filter-status" class="sr-only" role="status"></span>
+      <ol class="publication-list">
+        <li data-topics="remote trust">
+          <div class="paper-overview">
+            <div class="paper-description">
+              <h3><a href="https://arxiv.org/abs/2611.35527">Interventional Analysis of Evidence Faithfulness in Generative Cloud Removal</a></h3>
+              <div class="paper-meta">
+                <p class="authors"><strong>Yuxi Lu</strong>, Kunqi Li, Zhidong Li, Chenya Huang, Biao Wu, Qizhen Lan, Ronghao Chen, Bin Liang</p>
+                <p class="venue">NeurIPS 2026 XAI4Science Workshop (non-archival)</p>
+                <p class="pub-date">Preprint posted <time datetime="2026-11-26">26 November 2026</time></p>
+              </div>
+            </div>
+            <div class="paper-figure">
+              <a href="assets/unicr-comparison.pdf" target="_blank" rel="noopener" aria-label="Enlarge UniCR cloud removal comparison (PDF)">
+                <img src="assets/unicr-comparison-thumb.webp" width="760" height="432" loading="lazy" decoding="async" alt="Cloudy inputs and reference images alongside reconstructions from UniCR and other cloud removal methods.">
+              </a>
+            </div>
+          </div>
+          <div class="paper-tools">
+            <div class="paper-links"><a href="https://arxiv.org/abs/2611.35527">arXiv</a><a href="assets/UniCR_Interventional_Poster_61x85.pdf">Poster PDF</a></div>
+            <details class="citation">
+              <summary>BibTeX</summary>
+              <div class="citation-box">
+                <pre><code>@misc{lu2026unicr,
+  title = {Interventional Analysis of Evidence Faithfulness in Generative Cloud Removal},
+  author = {Yuxi Lu and Kunqi Li and Zhidong Li and Chenya Huang and Biao Wu and Qizhen Lan and Ronghao Chen and Bin Liang},
+  year = {2026},
+  eprint = {2611.35527},
+  archivePrefix = {arXiv},
+  primaryClass = {cs.CV},
+  url = {https://arxiv.org/abs/2611.35527},
+  note = {{NeurIPS} 2026 {XAI4Science} Workshop (non-archival)}
+}</code></pre>
+              </div>
+            </details>
+          </div>
+        </li>
+        <li data-topics="trust">
+          <div class="paper-overview">
+            <div class="paper-description">
+              <h3><a href="https://arxiv.org/abs/2611.35494">When Accuracy Is Not Enough: Evaluating Trustworthiness in High-Stakes Lease Interpretation</a></h3>
+              <div class="paper-meta">
+                <p class="authors">Bin Liang, <strong>Yuxi Lu</strong>, Jin Wang, Zhidong Li</p>
+                <p class="venue">NeurIPS 2026 TAE (Trust-AI-Eval) Workshop (non-archival)</p>
+                <p class="pub-date">Preprint posted <time datetime="2026-11-26">26 November 2026</time></p>
+              </div>
+            </div>
+            <div class="paper-figure">
+              <a href="assets/lease-fig2.pdf" target="_blank" rel="noopener" aria-label="Enlarge lease interpretation Figure 2 (PDF)">
+                <img src="assets/lease-fig2-thumb.webp" width="760" height="485" loading="lazy" decoding="async" alt="Trustworthy response rates and hard failure rates across tenancy topics.">
+              </a>
+            </div>
+          </div>
+          <div class="paper-tools">
+            <div class="paper-links"><a href="https://arxiv.org/abs/2611.35494">arXiv</a></div>
+            <details class="citation">
+              <summary>BibTeX</summary>
+              <div class="citation-box">
+                <pre><code>@misc{liang2026lease,
+  title = {When Accuracy Is Not Enough: Evaluating Trustworthiness in High-Stakes Lease Interpretation},
+  author = {Bin Liang and Yuxi Lu and Jin Wang and Zhidong Li},
+  year = {2026},
+  eprint = {2611.35494},
+  archivePrefix = {arXiv},
+  primaryClass = {cs.AI},
+  url = {https://arxiv.org/abs/2611.35494},
+  note = {{NeurIPS} 2026 {TAE} (Trust-{AI}-Eval) Workshop (non-archival)}
+}</code></pre>
+              </div>
+            </details>
+          </div>
+        </li>
+        <li data-topics="world">
+          <div class="paper-overview">
+            <div class="paper-description">
+              <h3><a href="https://doi.org/10.3390/eng7100561">State, Action, and Transition: An Application-Oriented Bottleneck-Driven Survey of World Models</a></h3>
+              <div class="paper-meta">
+                <p class="authors"><strong>Yuxi Lu</strong>, Zhidong Li, Kunqi Li, Chenya Huang, Bin Liang</p>
+                <p class="venue">Eng, 7(10), 561</p>
+                <p class="pub-date">Published online <time datetime="2026-10-15">15 October 2026</time></p>
+              </div>
+            </div>
+            <div class="paper-figure">
+              <a href="assets/world-model-survey-fig1.pdf" target="_blank" rel="noopener" aria-label="Enlarge world model survey Figure 1 (PDF)">
+                <img src="assets/world-model-survey-fig1-thumb.webp" width="760" height="428" loading="lazy" decoding="async" alt="State and action representations and approaches to transition modeling.">
+              </a>
+            </div>
+          </div>
+          <div class="paper-tools">
+            <div class="paper-links"><a href="https://doi.org/10.3390/eng7100561">DOI</a></div>
+            <details class="citation">
+              <summary>BibTeX</summary>
+              <div class="citation-box">
+                <pre><code>@article{lu2026worldmodelsurvey,
+  author = {Lu, Yuxi and Li, Zhidong and Li, Kunqi and Huang, Chenya and Liang, Bin},
+  title = {State, Action, and Transition: An Application-Oriented Bottleneck-Driven Survey of World Models},
+  journal = {Eng},
+  year = {2026},
+  volume = {7},
+  number = {10},
+  pages = {561},
+  doi = {10.3390/eng7100561}
+}</code></pre>
+              </div>
+            </details>
+          </div>
+        </li>
+        <li data-topics="remote">
+          <div class="paper-overview">
+            <div class="paper-description">
+              <h3><a href="https://doi.org/10.1007/978-981-92-1926-1_47">Transferring Physical Priors into Remote Sensing Segmentation via Large Language Models</a></h3>
+              <div class="paper-meta">
+                <p class="authors"><strong>Yuxi Lu</strong>, Kunqi Li, Zhidong Li, Xiaohan Su, Biao Wu, Chenya Huang, Bin Liang</p>
+                <p class="venue">PAKDD 2026, pp. 586–597</p>
+                <p class="pub-date">Published online <time datetime="2026-06-30">30 June 2026</time></p>
+              </div>
+            </div>
+            <div class="paper-figure">
+              <a href="assets/priorseg-fig4.pdf" target="_blank" rel="noopener" aria-label="Enlarge PriorSeg Figure 4 (PDF)">
+                <img src="assets/priorseg-fig4-thumb.webp" width="760" height="321" loading="lazy" decoding="async" alt="PriorSeg architecture combining a frozen segmentation backbone with physical priors.">
+              </a>
+              <a href="assets/priorseg-segmentation-comparison.pdf" target="_blank" rel="noopener" aria-label="Enlarge the PriorSeg segmentation comparison (PDF)">
+                <img src="assets/priorseg-segmentation-comparison-thumb.webp" width="760" height="207" loading="lazy" decoding="async" alt="Segmentation of a wind turbine using RGB imagery alone and with a physical prior.">
+              </a>
+            </div>
+          </div>
+          <div class="paper-tools">
+            <div class="paper-links"><a href="https://doi.org/10.1007/978-981-92-1926-1_47">DOI</a></div>
+            <details class="citation">
+              <summary>BibTeX</summary>
+              <div class="citation-box">
+                <pre><code>@inproceedings{lu2027physicalpriors,
+  author = {Lu, Yuxi and Li, Kunqi and Li, Zhidong and Su, Xiaohan and Wu, Biao and Huang, Chenya and Liang, Bin},
+  title = {Transferring Physical Priors into Remote Sensing Segmentation via Large Language Models},
+  editor = {Wong, Raymond Chi-Wing and Tong, Hanghang and Lu, Hua and Kwok, James and Salim, Flora and Song, Yuanfeng and Yiu, Man Lung},
+  booktitle = {Data Science: Foundations and Applications},
+  publisher = {Springer Nature Singapore},
+  year = {2027},
+  pages = {586--597},
+  doi = {10.1007/978-981-92-1926-1_47}
+}</code></pre>
+              </div>
+            </details>
+          </div>
+        </li>
+        <li data-topics="remote">
+          <div class="paper-overview">
+            <div class="paper-description">
+              <h3><a href="https://doi.org/10.1007/978-981-95-4398-4_14">HOTA: Hierarchical Overlap-Tiling Aggregation for Large-Area 3D Flood Mapping</a></h3>
+              <div class="paper-meta">
+                <p class="authors">Wenfeng Jia, Bin Liang, <strong>Yuxi Lu</strong>, Attavit Wilaiwongsakul, Muhammad Arif Khan, Lihong Zheng</p>
+                <p class="venue">ACPR 2025, pp. 188–202</p>
+                <p class="pub-date">Published online <time datetime="2025-11-09">9 November 2025</time></p>
+              </div>
+            </div>
+            <div class="paper-figure">
+              <a href="assets/hota-fig11.png" target="_blank" rel="noopener" aria-label="Enlarge HOTA Figure 11 (PNG)">
+                <img src="assets/hota-fig11-thumb.webp" width="548" height="520" loading="lazy" decoding="async" alt="Three-dimensional flood reconstruction and boundary depth errors before and after optimization.">
+              </a>
+            </div>
+          </div>
+          <div class="paper-tools">
+            <div class="paper-links"><a href="https://doi.org/10.1007/978-981-95-4398-4_14">DOI</a></div>
+            <details class="citation">
+              <summary>BibTeX</summary>
+              <div class="citation-box">
+                <pre><code>@inproceedings{jia2026hota,
+  author = {Jia, Wenfeng and Liang, Bin and Lu, Yuxi and Wilaiwongsakul, Attavit and Khan, Muhammad Arif and Zheng, Lihong},
+  title = {{HOTA}: Hierarchical Overlap-Tiling Aggregation for Large-Area {3D} Flood Mapping},
+  editor = {Wallraven, Christian and He, Ran and Lovell, Brian and Chakraborty, Prithwi},
+  booktitle = {Pattern Recognition and Computer Vision},
+  publisher = {Springer Nature Singapore},
+  year = {2026},
+  pages = {188--202},
+  doi = {10.1007/978-981-95-4398-4_14}
+}</code></pre>
+              </div>
+            </details>
+          </div>
+        </li>
+        <li data-topics="remote world">
+          <div class="paper-overview">
+            <div class="paper-description">
+              <h3><a href="https://arxiv.org/abs/2509.17808">Remote Sensing-Oriented World Model</a></h3>
+              <div class="paper-meta">
+                <p class="authors"><strong>Yuxi Lu</strong>, Biao Wu, Zhidong Li, Kunqi Li, Chenya Huang, Huacan Wang, Qizhen Lan, Ronghao Chen, Ling Chen, Bin Liang</p>
+                <p class="venue">arXiv preprint</p>
+                <p class="pub-date">First posted <time datetime="2025-09-22">22 September 2025</time></p>
+              </div>
+            </div>
+            <div class="paper-figure">
+              <a href="assets/remote-world-model-fig2.pdf" target="_blank" rel="noopener" aria-label="Enlarge remote sensing world model Figure 2 (PDF)">
+                <img src="assets/remote-world-model-fig2-thumb.webp" width="760" height="351" loading="lazy" decoding="async" alt="Directional satellite image generation examples for RemoteBAGEL and comparison models.">
+              </a>
+              <a href="assets/remote-world-model-fig4.pdf" target="_blank" rel="noopener" aria-label="Enlarge remote sensing world model Figure 4 (PDF)">
+                <img src="assets/remote-world-model-fig4-thumb.webp" width="760" height="337" loading="lazy" decoding="async" alt="RemoteBAGEL trajectory construction, directional instruction triplets, and model architecture.">
+              </a>
+            </div>
+          </div>
+          <div class="paper-tools">
+            <div class="paper-links"><a href="https://arxiv.org/abs/2509.17808">arXiv</a></div>
+            <details class="citation">
+              <summary>BibTeX</summary>
+              <div class="citation-box">
+                <pre><code>@misc{lu2025remotesensing,
+  title = {Remote Sensing-Oriented World Model},
+  author = {Yuxi Lu and Biao Wu and Zhidong Li and Kunqi Li and Chenya Huang and Huacan Wang and Qizhen Lan and Ronghao Chen and Ling Chen and Bin Liang},
+  year = {2025},
+  eprint = {2509.17808},
+  archivePrefix = {arXiv},
+  primaryClass = {cs.LG},
+  url = {https://arxiv.org/abs/2509.17808}
+}</code></pre>
+              </div>
+            </details>
+          </div>
+        </li>
+        <li data-topics="remote">
+          <div class="paper-overview">
+            <div class="paper-description">
+              <h3><a href="https://doi.org/10.1007/978-981-96-8295-9_2">A Comprehensive Survey on Deep Learning Solutions for 3D Flood Mapping</a></h3>
+              <div class="paper-meta">
+                <p class="authors">Wenfeng Jia, Bin Liang, <strong>Yuxi Lu</strong>, Muhammad Arif Khan, Lihong Zheng</p>
+                <p class="venue">PAKDD 2025, pp. 21–38</p>
+                <p class="pub-date">Published online <time datetime="2025-06-20">20 June 2025</time></p>
+              </div>
+            </div>
+            <div class="paper-figure">
+              <a href="assets/flood-survey-fig1.png" target="_blank" rel="noopener" aria-label="Enlarge flood mapping survey Figure 1 (PNG)">
+                <img src="assets/flood-survey-fig1-thumb.webp" width="760" height="458" loading="lazy" decoding="async" alt="Task decomposition and end-to-end approaches to 3D flood mapping.">
+              </a>
+            </div>
+          </div>
+          <div class="paper-tools">
+            <div class="paper-links"><a href="https://doi.org/10.1007/978-981-96-8295-9_2">DOI</a></div>
+            <details class="citation">
+              <summary>BibTeX</summary>
+              <div class="citation-box">
+                <pre><code>@inproceedings{jia2025floodsurvey,
+  author = {Jia, Wenfeng and Liang, Bin and Lu, Yuxi and Khan, Muhammad Arif and Zheng, Lihong},
+  title = {A Comprehensive Survey on Deep Learning Solutions for {3D} Flood Mapping},
+  editor = {Wu, Xintao and Spiliopoulou, Myra and Wang, Can and Kumar, Vipin and Cao, Longbing and Zhou, Xiangmin and Pang, Guansong and Gama, Joao},
+  booktitle = {Data Science: Foundations and Applications},
+  publisher = {Springer Nature Singapore},
+  year = {2025},
+  pages = {21--38},
+  doi = {10.1007/978-981-96-8295-9_2}
+}</code></pre>
+              </div>
+            </details>
+          </div>
+        </li>
+      </ol>
+    </section>
+  </main>
+</body>
+</html>
